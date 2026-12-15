@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Aariz Rafi">
+  <title>Apartment Society Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="auth" class="auth">
+    <form id="authForm" class="panel">
+      <h1>Apartment Society Manager</h1>
+      <p class="muted">Residents, complaints and maintenance</p>
+      <input id="aName" placeholder="Full name" hidden>
+      <input id="aEmail" type="email" placeholder="Email" value="demo@example.com" required>
+      <input id="aPass" type="password" placeholder="Password" value="demo1234" required>
+      <button id="aBtn">Log in</button>
+      <p class="muted"><a href="#" id="aToggle">Create an account</a></p>
+      <p id="aErr" class="error"></p>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <aside>
+      <h2>Apartment Society Manager</h2>
+      <nav id="nav"></nav>
+      <div class="me"><span id="meName"></span><button id="logout" class="ghost">Log out</button></div>
+    </aside>
+    <main id="view"></main>
+  </div>
+
+  <footer>© 2026 Aariz Rafi. All rights reserved.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

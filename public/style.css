@@ -1,0 +1,39 @@
+/* Apartment Society Manager — Copyright (c) 2026 Aariz Rafi. All rights reserved. */
+:root { --brand: #475569; --bg: #f6f7f9; --panel: #fff; --text: #1f2430; --muted: #6b7280; --line: #e5e7eb; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font-family: system-ui, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); }
+input, select, textarea, button { font: inherit; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+textarea { min-height: 80px; }
+button { background: var(--brand); color: #fff; border: 0; cursor: pointer; }
+button:hover { filter: brightness(1.1); }
+button.ghost { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+button.danger { background: #dc2626; }
+.auth { min-height: 92vh; display: grid; place-items: center; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+.auth .panel { width: 340px; display: flex; flex-direction: column; gap: 10px; }
+.auth h1 { margin: 0; color: var(--brand); font-size: 1.5rem; }
+.muted { color: var(--muted); margin: 0; } .error { color: #dc2626; margin: 0; }
+#app { display: grid; grid-template-columns: 240px 1fr; min-height: 95vh; }
+aside { background: var(--brand); color: #fff; padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+aside h2 { font-size: 1.1rem; margin: 0 0 12px; }
+nav button { display: block; width: 100%; text-align: left; background: transparent; color: #fff; opacity: .8; }
+nav button.on { background: rgba(255,255,255,.18); opacity: 1; }
+.me { margin-top: auto; display: flex; flex-direction: column; gap: 6px; } .me .ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+main { padding: 28px; overflow: auto; }
+.bar { display: flex; gap: 10px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; } .bar h1 { margin: 0; flex: 1; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.card b { display: block; font-size: 1.8rem; color: var(--brand); }
+.chart div { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-size: .9rem; }
+.chart span { width: 120px; } .chart i { height: 14px; background: var(--brand); border-radius: 4px; display: block; }
+table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 12px; overflow: hidden; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; font-size: .92rem; }
+th { background: #fafafa; text-transform: capitalize; }
+td.actions { white-space: nowrap; } td.actions button { padding: 5px 10px; margin-left: 4px; }
+.badge { background: color-mix(in srgb, var(--brand) 15%, white); color: var(--brand); padding: 3px 8px; border-radius: 99px; font-size: .8rem; }
+dialog { border: 0; border-radius: 14px; padding: 22px; width: min(460px, 92vw); }
+dialog form { display: flex; flex-direction: column; gap: 10px; } dialog label { font-size: .85rem; color: var(--muted); text-transform: capitalize; }
+.empty { padding: 30px; text-align: center; color: var(--muted); }
+footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 10px; }
+@media (max-width: 760px) { #app { grid-template-columns: 1fr; } }

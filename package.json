@@ -1,0 +1,15 @@
+{
+  "name": "apartment-society-manager",
+  "version": "1.0.0",
+  "description": "Apartment Society Manager \u2014 Residents, complaints and maintenance",
+  "author": "Aariz Rafi",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
